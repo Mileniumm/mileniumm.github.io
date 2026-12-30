@@ -1,0 +1,443 @@
+<!doctype html>
+<html lang="es-AR">
+  <head>
+    <meta charset="utf-8" />
+    <title>Milena Previgliano · Desarrolladora y artista visual</title>
+    <meta
+      name="description"
+      content="Desarrolladora fullstack con foco en frontend, UX/UI e ilustración. Proyectos, caso de estudio y mi recorrido."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Milena Previgliano · Desarrolladora y artista visual" />
+    <meta
+      property="og:description"
+      content="Desarrolladora fullstack con foco en frontend, UX/UI e ilustración. Proyectos, caso de estudio y mi recorrido."
+    />
+    <meta property="og:url" content="https://mileniumm.github.io/" />
+    <meta property="og:image" content="https://mileniumm.github.io/img/portada.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="img/icono.svg" type="image/svg+xml" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&family=Yeseva+One&display=swap" />
+    <link rel="stylesheet" href="css/estilos.css" />
+    <script defer src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/matter-js@0.19.0/build/matter.min.js"></script>
+    <script type="module" src="js/paisaje.js"></script>
+    <script type="module" src="js/isla.js"></script>
+    <script type="module" src="js/galeria.js"></script>
+    <script type="module" src="js/caso.js"></script>
+  </head>
+  <body>
+    <header class="hero" id="inicio">
+      <nav aria-label="Principal">
+        <a href="#inicio">Milena</a><a href="#proyectos">Proyectos</a><a href="#ilustraciones">Dibujos</a><a href="#recorrido">Recorrido</a
+        ><a href="#contacto">Contacto</a>
+      </nav>
+      <svg id="esc" aria-hidden="true" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice">
+        <defs>
+          <linearGradient id="cielo" x2="0" y2="1">
+            <stop stop-color="#ffdcb8" />
+            <stop offset=".22" stop-color="#fdbfae" />
+            <stop offset=".45" stop-color="#f59ab2" />
+            <stop offset=".7" stop-color="#d58ac4" />
+          </linearGradient>
+          <radialGradient id="sol">
+            <stop stop-color="#fff4d6" />
+            <stop offset=".3" stop-color="#ffe7c0" stop-opacity=".75" />
+            <stop offset="1" stop-color="#ffd9b0" stop-opacity="0" />
+          </radialGradient>
+          <linearGradient id="m1" x2="0" y2="1">
+            <stop stop-color="#eda0bd" />
+            <stop offset="1" stop-color="#d79bd0" />
+          </linearGradient>
+          <linearGradient id="m2" x2="0" y2="1">
+            <stop stop-color="#bd7fc0" />
+            <stop offset="1" stop-color="#b98fd6" />
+          </linearGradient>
+          <linearGradient id="m3" x2="0" y2="1">
+            <stop stop-color="#7d57a8" />
+            <stop offset="1" stop-color="#a383cf" />
+          </linearGradient>
+          <linearGradient id="bru" x2="0" y2="1">
+            <stop stop-color="#f5c3dc" stop-opacity="0" />
+            <stop offset="1" stop-color="#f5c3dc" stop-opacity=".75" />
+          </linearGradient>
+          <linearGradient id="agua" x2="0" y2="1">
+            <stop stop-color="#f9c4cf" />
+            <stop offset=".4" stop-color="#c696d8" />
+            <stop offset="1" stop-color="#5a41a0" />
+          </linearGradient>
+          <linearGradient id="loma" x2="0" y2="1">
+            <stop stop-color="#7a4f9e" />
+            <stop offset=".35" stop-color="#533688" />
+            <stop offset="1" stop-color="#2c1c62" />
+          </linearGradient>
+          <linearGradient id="pared" x2="1">
+            <stop stop-color="#6d4590" />
+            <stop offset="1" stop-color="#e79bb0" />
+          </linearGradient>
+          <linearGradient id="techo" x2="1" y2="1">
+            <stop stop-color="#3a2470" />
+            <stop offset="1" stop-color="#8a4a8e" />
+          </linearGradient>
+          <radialGradient id="halo">
+            <stop stop-color="#ffd37d" stop-opacity=".75" />
+            <stop offset="1" stop-color="#ffb37d" stop-opacity="0" />
+          </radialGradient>
+          <linearGradient id="fin" x2="0" y2="1">
+            <stop stop-color="#33206c" />
+            <stop offset="1" stop-color="#1d1344" />
+          </linearGradient>
+        </defs>
+        <g aria-hidden="true">
+          <path fill="url(#cielo)" d="M-60-40h1720v980H-60z" />
+          <g data-p="4">
+            <circle cx="742" cy="378" r="330" fill="url(#sol)" />
+            <circle cx="742" cy="378" r="62" fill="#fff6e0" />
+          </g>
+          <g data-p="7" id="nubes"></g>
+          <g data-p="10">
+            <path
+              fill="url(#m1)"
+              d="M-60 520C60 440 130 400 210 392c70-6 120 46 200 40 90-8 130-92 230-96 80-2 130 80 220 98 90 16 150-34 230-26 110 10 160 80 260 70 100-8 170-90 310-84v420H-60z"
+            />
+            <path
+              fill="#ffc9bd"
+              opacity=".8"
+              d="M640 336c80-2 130 80 220 98-60 4-120-20-160-10-30-20-60-60-60-88zM1090 408c110 10 160 80 260 70-70 22-150 2-200-14-30-14-50-36-60-56zM210 392c70-6 120 46 200 40-60 24-130 14-160 0-20-10-34-24-40-40z"
+            />
+          </g>
+          <g data-p="16">
+            <path
+              fill="url(#m2)"
+              d="M-60 560c110-70 210-60 320-30 120 30 180-40 300-46 130-4 190 80 320 78 130-4 180-90 320-92 140 0 240 70 460 20v400H-60z"
+            />
+            <path
+              fill="#e59fc4"
+              opacity=".55"
+              d="M560 484c130-4 190 80 320 78-90 26-170 0-210-24-50-14-90-34-110-54zM1200 470c140 0 240 70 460 20v22c-140 50-240 30-330 0-60-10-100-26-130-42z"
+            />
+            <path fill="url(#bru)" d="M-60 500h1720v170H-60z" />
+          </g>
+          <g data-p="22">
+            <path
+              fill="url(#m3)"
+              d="M-60 640c160-60 300-40 430-20 160 20 260-26 400-20 180 10 260 40 420 20 160-24 300-50 470-20v330H-60z"
+            />
+            <g id="pinos"></g>
+            <path fill="url(#bru)" d="M-60 570h1720v110H-60z" />
+          </g>
+          <g data-p="26">
+            <path fill="url(#agua)" d="M-60 672h1720v270H-60z" />
+            <g id="ondas"></g>
+          </g>
+        </g>
+        <g data-p="58">
+          <g>
+            <path
+              fill="url(#fin)"
+              d="M-80 800c120-40 240-20 340 10 130 34 260 30 380 6 150-30 260 20 420 24 180 0 320-90 640-70v200H-80z"
+            />
+            <g id="pasto"></g>
+          </g>
+        </g>
+        <g id="flores" aria-hidden="true"></g>
+      </svg>
+      <div class="isla" id="isla">
+        <img
+          id="foto"
+          src="img/cerrado.webp"
+          alt="Isla flotante en 3D con una casa rosa, un lapacho en flor, una cascada y un buzón"
+          draggable="false"
+        /><img
+          id="foto2"
+          src="img/abierto.webp"
+          alt="Interior del taller: atril y pinturas de un lado, computadora con código del otro"
+          draggable="false"
+        />
+        <button id="toque" tabindex="-1" aria-hidden="true"></button>
+        <a class="lugar" id="l2" href="#recorrido" draggable="false">Recorrido</a
+        ><a class="lugar" id="l3" href="#contacto" draggable="false">Contacto</a
+        ><button class="lugar" id="l1" aria-expanded="false" aria-controls="ficha">Abrir el taller</button>
+        <a class="lugar" id="l4" href="#proyectos" draggable="false">Programo</a
+        ><a class="lugar" id="l5" href="#ilustraciones" draggable="false">Pinto</a>
+      </div>
+      <p class="pista" id="pista" hidden>Arrastrá la isla para girarla</p>
+      <div class="ficha" id="ficha">
+        <h2>Mi taller</h2>
+        <p>
+          De un lado el atril, del otro la compu. Tocá <strong>Pinto</strong> o <strong>Programo</strong> para ver lo que hago en cada uno.
+        </p>
+        <button class="bot" id="cerrar">Cerrar la casa</button>
+      </div>
+      <div class="tit">
+        <h1>Milena Previgliano</h1>
+        <p>Pinto y programo. Soy desarrolladora fullstack y mi fuerte es el frontend y lo visual.</p>
+      </div>
+    </header>
+    <section class="band" id="proyectos">
+      <div class="in">
+        <h2>Del taller a la pantalla</h2>
+        <div class="obra">
+          <article class="grande">
+            <button class="marco" data-caso aria-label="Abrir el caso de estudio de ISCGB">
+              <img src="img/iscgb-panel-docente.webp" width="1500" height="937" alt="Panel del docente en ISCGB" loading="lazy" /><img
+                class="tel"
+                src="img/iscgb-panel-alumno-celular.webp"
+                width="620"
+                height="1341"
+                alt="Panel del alumno en un celular"
+                loading="lazy"
+              />
+            </button>
+            <div>
+              <h3>ISCGB, gestión académica</h3>
+              <p>
+                Mi trabajo más completo: un sistema que reemplaza los legajos en papel de un instituto, con cuatro roles. Diseñé las
+                pantallas en Figma e hice la mayor parte del frontend en Angular, en equipo.
+              </p>
+              <div class="bots">
+                <a class="bot" href="#caso-iscgb">Ver el caso de estudio</a
+                ><a class="bot linea" href="https://github.com/Mileniumm/iscgb-frontend">Ver el código</a>
+              </div>
+            </div>
+          </article>
+          <article>
+            <svg viewBox="0 0 500 420" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Barra con discos de gimnasio">
+              <path fill="#f283a8" d="M0 0h500v420H0z" />
+              <path fill="#c9478a" d="M0 300h500v120H0z" />
+              <ellipse cx="250" cy="326" rx="220" ry="16" fill="#8f2560" />
+              <path fill="#1d1344" d="M20 192h460v18H20z" />
+              <path fill="#fff" d="M20 192h460v5H20z" opacity=".5" />
+              <g>
+                <rect x="86" y="76" width="42" height="250" rx="14" fill="#33206c" />
+                <rect x="134" y="112" width="32" height="178" rx="12" fill="#ffd37d" />
+                <rect x="334" y="112" width="32" height="178" rx="12" fill="#ffd37d" />
+                <rect x="372" y="76" width="42" height="250" rx="14" fill="#33206c" />
+                <path fill="#7d57a8" d="M92 90h9v222h-9zM378 90h9v222h-9z" />
+              </g>
+            </svg>
+            <h3>InfoxGym</h3>
+            <p>Web de un gimnasio con horarios y panel de administración. Next.js, NestJS y Supabase.</p>
+            <a class="bot" href="https://github.com/Mileniumm/infoxgym-front">Ver el código</a>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="band" id="ilustraciones">
+      <div class="in">
+        <div class="gcab">
+          <div>
+            <h2>Mis dibujos</h2>
+            <p id="gtexto">Agarralos y tiralos, o tocá uno para verlo en grande.</p>
+          </div>
+          <div class="gbot">
+            <button id="bjugar" aria-pressed="true">Jugar</button><button id="bordenar" aria-pressed="false">Ordenar</button
+            ><button id="bsacudir">Sacudir</button>
+          </div>
+        </div>
+      </div>
+      <div id="mesa" class="juega"></div>
+      <dialog id="visor" aria-labelledby="vtit">
+        <div class="vcaja">
+          <div class="vimg"><img id="vfoto" alt="" /></div>
+          <div class="vtxt">
+            <h3 id="vtit"></h3>
+            <p id="vdat"></p>
+            <div class="vnav">
+              <button id="vant">Anterior</button><button id="vsig">Siguiente</button><button id="vcer" autofocus>Cerrar</button>
+            </div>
+          </div>
+        </div>
+      </dialog>
+    </section>
+    <section class="band" id="recorrido">
+      <div class="in">
+        <h2>Dos caminos que terminan en el mismo proyecto</h2>
+        <ol class="ruta" id="ruta">
+          <svg aria-hidden="true"></svg>
+          <li class="a">
+            <h3>Artes Visuales</h3>
+            <p>Licenciatura en la Universidad Nacional de Córdoba, con orientación en pintura y medios múltiples.</p>
+          </li>
+          <li class="c">
+            <h3>Soporte en ENCODE</h3>
+            <p>Atención a empresas que usan sistemas de firma digital.</p>
+          </li>
+          <li class="a">
+            <h3>Ilustración y animación</h3>
+            <p>Dibujo de cuaderno y vector en capas, con Illustrator y Clip Studio.</p>
+          </li>
+          <li class="c">
+            <h3>Desarrollo de Software</h3>
+            <p>Tecnicatura Superior en Quality ISAD, terminada en diciembre de 2026.</p>
+          </li>
+          <li class="f j">
+            <h3>Diseño UX/UI</h3>
+            <p>Diplomatura de la UTN, de octubre de 2026 a abril de 2027.</p>
+          </li>
+          <li class="f">
+            <h3>Trabajo final</h3>
+            <p>Una plataforma transmedia que une arte y software, con investigación y trabajo de campo.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+    <footer class="band" id="contacto">
+      <div class="in">
+        <h2>¿Armamos algo juntos?</h2>
+        <ul class="redes">
+          <li><a href="mailto:mileprevig@gmail.com">mileprevig@gmail.com</a><button id="copiar">Copiar mail</button></li>
+          <li><a href="https://www.linkedin.com/in/mile-/">LinkedIn</a></li>
+          <li><a href="https://github.com/Mileniumm">GitHub</a></li>
+        </ul>
+      </div>
+    </footer>
+    <main id="caso" hidden aria-labelledby="ctit">
+      <div class="cbar">
+        <a href="#proyectos">Volver al portafolio</a><a href="https://github.com/Mileniumm/iscgb-frontend">Ver el código</a>
+      </div>
+      <div class="chero">
+        <div class="in">
+          <h1 id="ctit" tabindex="-1">Un sistema web para dejar atrás los legajos en papel</h1>
+          <p>Alumnos y docentes suben sus documentos, la administración los revisa y todos ven qué falta.</p>
+          <div class="bots">
+            <a class="bot" href="https://github.com/Mileniumm/iscgb-frontend">Código del frontend</a
+            ><a class="bot linea" href="https://github.com/Mileniumm/iscgb-caso-de-estudio">Caso de estudio en GitHub</a>
+          </div>
+          <div class="cpant">
+            <img
+              src="img/iscgb-panel-docente.webp"
+              width="1500"
+              height="937"
+              alt="Panel del docente: un documento rechazado, totales por estado y actividad reciente"
+            /><img class="tel" src="img/iscgb-panel-alumno-celular.webp" width="620" height="1341" alt="Panel del alumno en un celular" />
+          </div>
+        </div>
+      </div>
+      <section class="band">
+        <div class="in">
+          <dl class="datos">
+            <div>
+              <dt>Mi rol</dt>
+              <dd>Diseño UX/UI de las pantallas en Figma y la mayor parte del frontend</dd>
+            </div>
+            <div>
+              <dt>Equipo</dt>
+              <dd>Hecho con compañeros, como práctica profesionalizante de la tecnicatura, 2026</dd>
+            </div>
+            <div>
+              <dt>Frontend</dt>
+              <dd>Angular 21, TypeScript, Tailwind CSS 4, RxJS y Vitest</dd>
+            </div>
+            <div>
+              <dt>Backend</dt>
+              <dd>API en .NET 10 con SQL Server, hecha por mis compañeros</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+      <section class="band" style="padding-top: 0">
+        <div class="in par">
+          <div>
+            <h2>El problema</h2>
+            <p>
+              El instituto llevaba los legajos en papel y en planillas, y los documentos se mandaban por correo. Hacía falta un solo lugar
+              para mantenerlos al día y ver cuáles faltaban.
+            </p>
+          </div>
+          <div>
+            <h2>La solución</h2>
+            <p>
+              Un sistema compartido por cuatro roles, donde cada persona ve solo lo que necesita. Los colores dicen en qué estado está cada
+              documento, siempre acompañados por texto.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section class="band roles">
+        <div class="in">
+          <h2>Una pantalla distinta para cada rol</h2>
+          <div class="tabs" role="tablist" aria-label="Roles" id="ctabs"></div>
+          <div class="rolp" role="tabpanel" id="crol" aria-live="polite">
+            <div>
+              <h3 id="crt"></h3>
+              <p id="crd"></p>
+            </div>
+            <div class="foto"><img id="cri" alt="" /></div>
+          </div>
+        </div>
+      </section>
+      <section class="band">
+        <div class="in">
+          <h2>Modo claro y oscuro desde un solo lugar</h2>
+          <p style="margin-top: 14px">Los componentes usan colores por nombre, no valores sueltos. Mové la línea para comparar.</p>
+          <div class="modo" id="cmodo">
+            <img src="img/iscgb-panel-docente.webp" width="1500" height="937" alt="Panel del docente en modo claro" /><img
+              src="img/iscgb-panel-docente-oscuro.webp"
+              width="1500"
+              height="937"
+              alt="El mismo panel en modo oscuro"
+            /><input id="cmr" type="range" min="0" max="100" value="50" aria-label="Comparar modo claro y oscuro" />
+          </div>
+        </div>
+      </section>
+      <section class="band tec">
+        <div class="in">
+          <h2>Las pantallas no saben de dónde vienen los datos</h2>
+          <p>
+            Dependen de un servicio abstracto. Así pude armar pantallas antes de que existiera el endpoint: pasar de datos simulados a la
+            API real es cambiar un archivo de configuración.
+          </p>
+          <div class="cambio" style="margin-top: 22px">
+            <button id="csim" aria-pressed="true">Datos simulados</button><button id="capi" aria-pressed="false">API real</button>
+          </div>
+          <div class="dia">
+            <div class="nodo"><b>Pantalla</b>Muestra y pide</div>
+            <div class="fl"></div>
+            <div class="nodo"><b>Servicio abstracto</b>Dice qué se puede pedir</div>
+            <div class="fl"></div>
+            <div class="dos">
+              <div class="nodo" id="nsim"><b>Servicio simulado</b>Datos inventados, para diseñar y probar</div>
+              <div class="nodo" id="napi"><b>Servicio HTTP</b>Traduce la respuesta de la API a modelos propios</div>
+            </div>
+          </div>
+          <p>Es inversión de dependencias, la D de SOLID.</p>
+          <ul class="lista">
+            <li>
+              <h3>Los datos se traducen en el borde</h3>
+              <p>Si el backend cambia un nombre, solo cambia un servicio. Las pantallas no se enteran.</p>
+            </li>
+            <li>
+              <h3>Contenedores y presentacionales</h3>
+              <p>Un componente maneja el estado. Los demás reciben datos y avisan eventos, lo que los hace fáciles de reutilizar.</p>
+            </li>
+            <li>
+              <h3>El color nunca va solo</h3>
+              <p>Libre, un parcial o completo: cada estado lleva su texto, para quien no distingue bien los colores.</p>
+            </li>
+            <li>
+              <h3>1177 tests automáticos</h3>
+              <p>Hechos con Vitest. Avisan si un cambio rompe algo que ya funcionaba.</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <section class="band cfin">
+        <div class="in">
+          <div>
+            <h2>Mirá el código o escribime</h2>
+            <p class="nota">
+              Los datos de las capturas son inventados. El código es mi copia del trabajo en equipo; el sistema y su desarrollo posterior
+              son de las organizaciones que lo administran.
+            </p>
+          </div>
+          <div class="bots">
+            <a class="bot" href="https://github.com/Mileniumm/iscgb-frontend">Código del frontend</a
+            ><a class="bot" href="#contacto">Contacto</a>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
