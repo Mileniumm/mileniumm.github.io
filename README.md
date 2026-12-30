@@ -30,6 +30,7 @@ Abrir `index.html` con doble clic no alcanza: el navegador bloquea la carga del 
 | Paisaje y recorrido | `js/paisaje.js` |
 | Física y visor de la galería | `js/galeria.js` |
 | Caso de estudio | `index.html` y `js/caso.js` |
+| Diseño en Figma, dentro del caso | `index.html` y `js/diseno.js` |
 
 ## Sumar un dibujo
 

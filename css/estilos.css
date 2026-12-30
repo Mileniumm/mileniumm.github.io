@@ -965,6 +965,139 @@ nav a:hover {
   font-size: clamp(28px, 3.4vw, 42px);
   margin-bottom: 14px;
 }
+.fig .tabs {
+  margin: 26px 0 18px;
+}
+.fpan {
+  margin: 0;
+}
+.fdes {
+  overflow-x: auto;
+  border-radius: 14px;
+  border: 1px solid #1d2b2633;
+}
+.fdes img {
+  display: block;
+  width: 100%;
+  min-width: 720px;
+  height: auto;
+}
+.fpan figcaption {
+  margin-top: 14px;
+  max-width: 64ch;
+}
+.proto {
+  display: grid;
+  grid-template-columns: minmax(0, 340px) minmax(0, 1fr);
+  gap: clamp(28px, 6vw, 88px);
+  align-items: center;
+  margin-top: clamp(56px, 8vw, 110px);
+}
+.proto h2,
+.sis h2 {
+  font-size: clamp(28px, 3.4vw, 42px);
+  margin-bottom: 14px;
+}
+.ptel {
+  border: 9px solid #1d2b26;
+  border-radius: 38px;
+  overflow: hidden;
+  background: #faf9f5;
+}
+.pscr {
+  height: min(620px, 74svh);
+  overflow-y: auto;
+  scrollbar-width: thin;
+}
+.plam {
+  position: relative;
+}
+.plam img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.plam button {
+  position: absolute;
+  padding: 0;
+  border: 0;
+  border-radius: 99px;
+  background: none;
+  cursor: pointer;
+}
+.plam button:hover {
+  background: #ffd37d55;
+}
+.sis {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(28px, 5vw, 72px);
+  align-items: center;
+  margin-top: clamp(56px, 8vw, 110px);
+}
+.mues,
+.sema {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+}
+.mues {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.mues li {
+  font-weight: 600;
+}
+.mues li::before {
+  content: '';
+  display: block;
+  height: 92px;
+  margin-bottom: 8px;
+  border-radius: 14px;
+  background: var(--c);
+}
+.mues span {
+  display: block;
+  font-weight: 400;
+  font-size: 15px;
+}
+.sema {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 26px;
+  margin-top: 24px;
+}
+.sema li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.sema li::before {
+  content: '';
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--c);
+}
+@media (max-width: 820px) {
+  .proto,
+  .sis {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .proto > :last-child {
+    order: -1;
+  }
+  .ptel {
+    width: min(340px, 100%);
+    margin: 0 auto;
+  }
+}
+@media (max-width: 460px) {
+  .mues {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
 .roles {
   background: var(--vc);
 }
@@ -989,6 +1122,7 @@ nav a:hover {
   cursor: pointer;
 }
 .tabs [aria-selected='true'],
+.tabs [aria-pressed='true'],
 .cambio [aria-pressed='true'] {
   background: var(--v);
   color: #fff;

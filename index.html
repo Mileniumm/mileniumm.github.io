@@ -26,6 +26,7 @@
     <script type="module" src="js/isla.js"></script>
     <script type="module" src="js/galeria.js"></script>
     <script type="module" src="js/caso.js"></script>
+    <script type="module" src="js/diseno.js"></script>
   </head>
   <body>
     <header class="hero" id="inicio">
@@ -352,6 +353,55 @@
               Un sistema compartido por cuatro roles, donde cada persona ve solo lo que necesita. Los colores dicen en qué estado está cada
               documento, siempre acompañados por texto.
             </p>
+          </div>
+        </div>
+      </section>
+      <section class="band fig" id="caso-diseno">
+        <div class="in">
+          <h2>La misma pantalla, del wireframe al código</h2>
+          <p style="margin-top: 14px">Diseñé las pantallas en Figma, para escritorio y para celular. Este es el panel del docente.</p>
+          <div class="tabs" role="group" aria-label="Versiones de la pantalla" id="fver"></div>
+          <figure class="fpan">
+            <div class="fdes" tabindex="0" role="group" aria-label="Captura de la pantalla"><img id="fimg" src="img/iscgb-figma-docente.webp" width="1440" height="900" alt="" /></div>
+            <figcaption id="ftxt" aria-live="polite"></figcaption>
+          </figure>
+          <div class="proto">
+            <div class="ptel">
+              <div class="pscr" id="pscr" tabindex="0" role="group" aria-label="Prototipo: solicitud de reconocimiento de saberes">
+                <div class="plam" id="plam"><img id="pimg" src="img/iscgb-figma-saberes-vacio.webp" width="390" height="1512" alt="" /></div>
+              </div>
+            </div>
+            <div>
+              <h2>Los errores también se diseñan</h2>
+              <p>
+                Así un alumno pide que le reconozcan una materia que aprobó en otra institución. Usá los botones de la pantalla: si enviás el
+                formulario vacío, te dice qué falta y dónde.
+              </p>
+              <div class="tabs" role="group" aria-label="Estados de la pantalla" id="pest"></div>
+              <p id="ptxt" aria-live="polite"></p>
+            </div>
+          </div>
+          <div class="sis">
+            <div>
+              <h2>Un sistema de diseño compartido con el código</h2>
+              <p>
+                Los colores son 81 variables en Figma, con modo claro y oscuro, y tienen su equivalente en Tailwind. Los botones, campos y
+                avisos son componentes con todos sus estados.
+              </p>
+            </div>
+            <div>
+              <ul class="mues" aria-label="Colores principales">
+                <li style="--c: #46695f">Principal<span>#46695F</span></li>
+                <li style="--c: #90c997">Acento<span>#90C997</span></li>
+                <li style="--c: #cfd18d">Lima<span>#CFD18D</span></li>
+                <li style="--c: #cbffd1">Menta<span>#CBFFD1</span></li>
+              </ul>
+              <ul class="sema" aria-label="Estados de un documento">
+                <li style="--c: #2f8f5b">Aprobado</li>
+                <li style="--c: #b07d0a">Pendiente</li>
+                <li style="--c: #c0392b">Rechazado</li>
+              </ul>
+            </div>
           </div>
         </div>
       </section>
